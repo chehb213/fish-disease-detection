@@ -110,9 +110,9 @@ biologically meaningful**, it only confirms the pipeline works.
 
 ```bash
 python generate_demo_images.py          # optional: look at demo_samples/*.png first
-python src/train.py --demo --epochs 8
-python src/evaluate.py --demo --checkpoint outputs/best_model.pt
-python src/gradcam.py --checkpoint outputs/best_model.pt --image demo_samples/aeromonas_hydrophila_0.png
+python train.py --demo --epochs 8
+python evaluate.py --demo --checkpoint outputs/best_model.pt
+python gradcam.py --checkpoint outputs/best_model.pt --image demo_samples/aeromonas_hydrophila_0.png
 ```
 
 ### 2. Real data mode
@@ -129,9 +129,9 @@ data/
 ```
 
 ```bash
-python src/train.py --data-dir data/ --model transfer --epochs 20
-python src/evaluate.py --data-dir data/ --checkpoint outputs/best_model.pt
-python src/gradcam.py --checkpoint outputs/best_model.pt --image data/aeromonas_hydrophila/example.jpg
+python train.py --data-dir data/ --model transfer --epochs 20
+python evaluate.py --data-dir data/ --checkpoint outputs/best_model.pt
+python gradcam.py --checkpoint outputs/best_model.pt --image data/aeromonas_hydrophila/example.jpg
 ```
 
 Key training arguments:
